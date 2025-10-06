@@ -1,0 +1,11 @@
+                        # simple explanation 
+
+          this simple code can find the day of the week using
+
+     the Doomsday algorithm, it works from the function inputs :(day,month,year) 
+
+
+
+    Remark : the code is not fully finished , i will improve it later to include
+    all centuries not just the current and past ones,when the code is complete i will
+                              upload the new version.
